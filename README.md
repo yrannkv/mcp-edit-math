@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/yrannkv-mcp-edit-math-badge.png)](https://mseep.ai/app/yrannkv-mcp-edit-math)
+
 # 🛡️ Edit Math Supervisor (MCP Server)
 
 ### An implementation of the Edit Approval State Machine (EASM)  
